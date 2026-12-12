@@ -31,3 +31,6 @@ vim.cmd([[
 
 vim.g.mkdp_browserfunc = "OpenMarkdownPreview"
 vim.g.mkdp_theme = "light"
+
+-- matikan go lang hint
+vim.lsp.inlay_hint.enable(false)
