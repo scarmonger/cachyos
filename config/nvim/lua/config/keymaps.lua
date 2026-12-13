@@ -63,9 +63,6 @@ vim.keymap.set("v", "L", "$h", { desc = "" })
 vim.keymap.set({ "n", "i" }, "<M-l>", "<esc>:bnext<cr>", { desc = "" })
 vim.keymap.set({ "n", "i" }, "<M-h>", "<esc>:bprevious<cr>", { desc = "" })
 
-vim.keymap.set("n", "<M-r>", ":w | GoRun<cr>", { desc = "GoRun" })
-vim.keymap.set("i", "<M-r>", "<esc>:w | GoRun<cr>", { desc = "GoRun" })
-
 -- vim.keymap.set("n", "<C-d>", '<esc>"_dd', { desc = "delete line when insert mode" })
 vim.keymap.set("i", "<C-d>", '<esc>"_ddi', { desc = "delete line when insert mode" })
 
