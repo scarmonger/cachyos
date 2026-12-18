@@ -109,7 +109,7 @@ driver = webdriver.Chrome()
 #driver.maximize_window()
 driver.implicitly_wait(30)
 
-driver.get('http://support.dataon.com/insys')
+driver.get('http://172.17.200.42/insys')
 #driver.get('https://sf7demo.dataon.com/')
 
 driver.find_element("xpath",'//input[@id="loginUsername-inputEl"]').send_keys(username)
